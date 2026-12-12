@@ -1,0 +1,11 @@
+name = "dera-alwafa"
+main = "src/worker.js"
+compatibility_date = "2026-12-12"
+[assets]
+directory = "./public"
+run_worker_first = ["/api/*"]
+[[d1_databases]]
+binding = "DB"
+database_name = "dera-alwafa-db"
+database_id = "158615f9-5f6e-438e-a73b-3a01588732d3"
+
