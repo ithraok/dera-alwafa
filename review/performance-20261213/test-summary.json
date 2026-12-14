@@ -1,0 +1,12 @@
+{
+  "passed": 24,
+  "failed": 0,
+  "skipped": 0,
+  "previous23Preserved": true,
+  "focusedNewTest": 1,
+  "loadScales": 4,
+  "concurrentParticipantsEach": 150,
+  "productionHTTPChecks": 9,
+  "productionBrowserChecks": 5,
+  "productionTestSubmissions": 0
+}

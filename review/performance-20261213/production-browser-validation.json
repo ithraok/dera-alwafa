@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "liveReadOnly": true,
+  "productionTestSubmissions": 0,
+  "statsDisplay": "١٬٤٥٣",
+  "completedDisplay": "١٢",
+  "simulatedWidths": [
+    1440,
+    390
+  ],
+  "physicalDevices": false,
+  "screenshotsExcludeParticipantMessages": true,
+  "requests": [
+    {
+      "http": 200,
+      "cache": "MISS",
+      "release": "dera-performance-20261214-v1"
+    }
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-14T01:58:27.578Z"
+}
