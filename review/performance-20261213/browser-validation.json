@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "syntheticOnly": true,
+  "productionWrites": 0,
+  "simulatedWidths": [
+    1440,
+    390
+  ],
+  "physicalDevices": false,
+  "checks": [
+    "No fabricated zero on initial503",
+    "Actual last-good1453 retained on outage",
+    "60second polling not15",
+    "Hidden-page polling stopped for5 simulated minutes",
+    "Online resumes refresh",
+    "Offline submission persisted with stable id",
+    "Lost acknowledgement retried without double count",
+    "Exactly120 shield pieces",
+    "Original CSS byte-identical",
+    "No horizontal overflow"
+  ],
+  "stateRequests": 7,
+  "postRequests": 4,
+  "errors": []
+}

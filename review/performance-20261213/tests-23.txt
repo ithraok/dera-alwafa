@@ -1,0 +1,33 @@
+(node:31372) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ additive migration preserves all existing rows and 12 completed shields (28.1083ms)
+✔ migration rerun leaves counters unchanged and triggers unique (0.8377ms)
+✔ 241 concurrent unique submissions from119 reach360 and exactly3 completion receipts (157.4271ms)
+✔ 100 simultaneous retries of one id count once and complete once (37.7634ms)
+✔ lost response retry preserves accepted identity without increment (1.3714ms)
+✔ conflicting reused id returns409 without touching original (1.1426ms)
+✔ custom pending message not counted until explicit approval; update category stays accurate (1.1091ms)
+✔ failed transaction rolls back row,counters and receipt together (1.0913ms)
+✔ state cache serves hit with no extra database calls; expires after30sec (3.4708ms)
+✔ cache coalesces concurrent public reads (17.8224ms)
+✔ database failure serves clearly marked last-good cache,never fabricated zero (19.6345ms)
+✔ failure without valid snapshot returns503 with no zero stats or sensitive error (0.8101ms)
+✔ cursor pagination with pending holes has no duplicates or missing approved messages (2.1891ms)
+✔ normal runtime queries never recount contributions and use approved_seq index (19.8373ms)
+✔ origin,content type,UUID and byte size validation prevent writes (1.1374ms)
+✔ invalid aggregate does not return invented state (1.1492ms)
+✔ public refresh is60seconds and backoff grows with RetryAfter respected (0.1533ms)
+✔ offline pending keys isolate concurrent tabs,keep ids,ack only confirmed entry (0.3662ms)
+✔ pending queue bounded to10 and does not discard earlier entries (0.4406ms)
+✔ snapshot validates counts and retains actual1453 rather than reference default (0.1947ms)
+✔ request marks transport/503 retryable and409 permanent (0.957ms)
+✔ live migration initialization last captures interleaved arrivals without loss (7.5137ms)
+✔ new counter schema and migration contain no destructive statement (0.2424ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 393.7775

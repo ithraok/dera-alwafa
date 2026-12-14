@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "syntheticOnly": true,
+  "productionRequests": 0,
+  "displayResults": [
+    {
+      "shields": 50,
+      "total": 6000,
+      "renderAndLoadMs": 1170,
+      "allArchiveNavigationMs": 7,
+      "maxArchiveDOM": 12,
+      "messageDOM": 20,
+      "archiveDatabaseRequests": 0
+    },
+    {
+      "shields": 100,
+      "total": 12000,
+      "renderAndLoadMs": 414,
+      "allArchiveNavigationMs": 10,
+      "maxArchiveDOM": 12,
+      "messageDOM": 20,
+      "archiveDatabaseRequests": 0
+    },
+    {
+      "shields": 500,
+      "total": 60000,
+      "renderAndLoadMs": 405,
+      "allArchiveNavigationMs": 27,
+      "maxArchiveDOM": 12,
+      "messageDOM": 20,
+      "archiveDatabaseRequests": 0
+    },
+    {
+      "shields": 1000,
+      "total": 120000,
+      "renderAndLoadMs": 415,
+      "allArchiveNavigationMs": 51,
+      "maxArchiveDOM": 12,
+      "messageDOM": 20,
+      "archiveDatabaseRequests": 0
+    }
+  ],
+  "pendingReloadRestored": true,
+  "lostAcknowledgementReloadDidNotDuplicate": true,
+  "errors": []
+}

@@ -1,0 +1,5 @@
+.wrangler/
+private/
+node_modules/
+*.sqlite*
+.env*

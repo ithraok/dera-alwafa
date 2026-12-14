@@ -1,0 +1,10 @@
+{
+  "name": "dera-alwafa",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:load": "node scripts/load-test.mjs",
+    "test:browser-scale": "node scripts/browser-scale-test.mjs"
+  }
+}

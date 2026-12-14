@@ -1,0 +1,21 @@
+{
+  "verified": true,
+  "method": "Independent D1 export restored locally in memory",
+  "allOriginalRowsHashMatched": true,
+  "originalRows": 1553,
+  "rowsHash": "e077065f300cdc34e7a7f4ec8fdbd7b078bd9af713aec5d7cc821edd6446210e",
+  "currentRows": 1553,
+  "pending": 100,
+  "newRows": 0,
+  "stats": {
+    "total": 1453,
+    "prayers": 894,
+    "thanks": 279,
+    "loyalty": 280,
+    "revision": 0
+  },
+  "completed": 12,
+  "triggers": 3,
+  "productionTestSubmissions": 0,
+  "verifiedAt": "2026-12-14T01:51:56.651Z"
+}

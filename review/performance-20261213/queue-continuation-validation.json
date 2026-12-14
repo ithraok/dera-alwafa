@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "syntheticOnly": true,
+  "check": "Remaining offline queue resumes after shield completion celebration",
+  "before": 1559,
+  "after": 1561,
+  "completed": 13
+}

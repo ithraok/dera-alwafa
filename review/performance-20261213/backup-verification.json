@@ -1,0 +1,9 @@
+{
+  "verified": true,
+  "format": "Windows DPAPI CurrentUser",
+  "bytes": 434909,
+  "sha256": "026675a1eb44498404556d5f387c035ee96a2c31df9c1065526d7d428e5eb89a",
+  "readbackVerified": true,
+  "containsProductionData": true,
+  "excludedFromGit": true
+}

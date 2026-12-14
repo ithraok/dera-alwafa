@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "syntheticOnly": true,
+  "engine": "Actual local D1 through Wrangler/Miniflare",
+  "uniqueSubmissions": 125,
+  "duplicateRetries": 30,
+  "total": 125,
+  "completed": 1,
+  "atomicMigrationStatements": 6,
+  "aggregateRowsRead": 1,
+  "messageWindowRowsRead": 20
+}

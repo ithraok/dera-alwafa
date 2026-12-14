@@ -1,0 +1,158 @@
+{
+  "passed": true,
+  "syntheticOnly": true,
+  "engine": "Actual local D1 (Wrangler/Miniflare); separate synthetic database identifier and local-only bindings",
+  "productionRequests": 0,
+  "archivePageSize": 12,
+  "messagePageSize": 20,
+  "results": [
+    {
+      "shieldsBefore": 50,
+      "contributionsBefore": 6000,
+      "concurrentParticipants": 150,
+      "totalAfter": 6150,
+      "completedAfter": 51,
+      "completionEvents": 1,
+      "aggregateRowsRead": 1,
+      "aggregateRowsWritten": 0,
+      "messageWindows": [
+        {
+          "position": 9007199254740991,
+          "rowsRead": 20,
+          "rowsWritten": 0
+        },
+        {
+          "position": 3000,
+          "rowsRead": 20,
+          "rowsWritten": 0
+        },
+        {
+          "position": 21,
+          "rowsRead": 20,
+          "rowsWritten": 0
+        }
+      ],
+      "newParticipationRowsRead": 4050,
+      "newParticipationRowsWritten": 1050,
+      "duplicateRetryRowsRead": 3750,
+      "duplicateRetryRowsWritten": 150,
+      "publicConcurrentRequests": 150,
+      "coldPublicDatabaseBatches": 1,
+      "coldPublicRowsRead": 21,
+      "cacheHitExtraDatabaseBatches": 0,
+      "elapsedMs": 6466,
+      "duplicateCounted": 0
+    },
+    {
+      "shieldsBefore": 100,
+      "contributionsBefore": 12000,
+      "concurrentParticipants": 150,
+      "totalAfter": 12150,
+      "completedAfter": 101,
+      "completionEvents": 1,
+      "aggregateRowsRead": 1,
+      "aggregateRowsWritten": 0,
+      "messageWindows": [
+        {
+          "position": 9007199254740991,
+          "rowsRead": 20,
+          "rowsWritten": 0
+        },
+        {
+          "position": 6000,
+          "rowsRead": 20,
+          "rowsWritten": 0
+        },
+        {
+          "position": 21,
+          "rowsRead": 20,
+          "rowsWritten": 0
+        }
+      ],
+      "newParticipationRowsRead": 4050,
+      "newParticipationRowsWritten": 1050,
+      "duplicateRetryRowsRead": 3750,
+      "duplicateRetryRowsWritten": 150,
+      "publicConcurrentRequests": 150,
+      "coldPublicDatabaseBatches": 1,
+      "coldPublicRowsRead": 21,
+      "cacheHitExtraDatabaseBatches": 0,
+      "elapsedMs": 7982,
+      "duplicateCounted": 0
+    },
+    {
+      "shieldsBefore": 500,
+      "contributionsBefore": 60000,
+      "concurrentParticipants": 150,
+      "totalAfter": 60150,
+      "completedAfter": 501,
+      "completionEvents": 1,
+      "aggregateRowsRead": 1,
+      "aggregateRowsWritten": 0,
+      "messageWindows": [
+        {
+          "position": 9007199254740991,
+          "rowsRead": 20,
+          "rowsWritten": 0
+        },
+        {
+          "position": 30000,
+          "rowsRead": 20,
+          "rowsWritten": 0
+        },
+        {
+          "position": 21,
+          "rowsRead": 20,
+          "rowsWritten": 0
+        }
+      ],
+      "newParticipationRowsRead": 4050,
+      "newParticipationRowsWritten": 1050,
+      "duplicateRetryRowsRead": 3750,
+      "duplicateRetryRowsWritten": 150,
+      "publicConcurrentRequests": 150,
+      "coldPublicDatabaseBatches": 1,
+      "coldPublicRowsRead": 21,
+      "cacheHitExtraDatabaseBatches": 0,
+      "elapsedMs": 7306,
+      "duplicateCounted": 0
+    },
+    {
+      "shieldsBefore": 1000,
+      "contributionsBefore": 120000,
+      "concurrentParticipants": 150,
+      "totalAfter": 120150,
+      "completedAfter": 1001,
+      "completionEvents": 1,
+      "aggregateRowsRead": 1,
+      "aggregateRowsWritten": 0,
+      "messageWindows": [
+        {
+          "position": 9007199254740991,
+          "rowsRead": 20,
+          "rowsWritten": 0
+        },
+        {
+          "position": 60000,
+          "rowsRead": 20,
+          "rowsWritten": 0
+        },
+        {
+          "position": 21,
+          "rowsRead": 20,
+          "rowsWritten": 0
+        }
+      ],
+      "newParticipationRowsRead": 4050,
+      "newParticipationRowsWritten": 1050,
+      "duplicateRetryRowsRead": 3750,
+      "duplicateRetryRowsWritten": 150,
+      "publicConcurrentRequests": 150,
+      "coldPublicDatabaseBatches": 1,
+      "coldPublicRowsRead": 21,
+      "cacheHitExtraDatabaseBatches": 0,
+      "elapsedMs": 6757,
+      "duplicateCounted": 0
+    }
+  ]
+}

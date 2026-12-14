@@ -1,0 +1,22 @@
+[
+  {
+    "path": "public/index.html",
+    "sha256": "35e2c00f554c1b4b38362a65bf14769a4954235494bb5c06cfa62904cd799c0b"
+  },
+  {
+    "path": "public/app.js",
+    "sha256": "a7b1a1b4053bdfa406d01a431c691ad2af2bb80cf430146619c0a929d04f72ac"
+  },
+  {
+    "path": "public/reliability.mjs",
+    "sha256": "42c361975e937ab056c2a3f7175757acb3c2c4333df0aabbdf62851f52a5bc5f"
+  },
+  {
+    "path": "src/worker.js",
+    "sha256": "484685791c3a7e298599570b11be7e687b914c343adebbd8bf821cbe62021a58"
+  },
+  {
+    "path": "migrations/0001_public_stats.sql",
+    "sha256": "94386e6bfad8113cecc76d1a1751a4c710e5de1ac739ed4af6bea46c006f9306"
+  }
+]

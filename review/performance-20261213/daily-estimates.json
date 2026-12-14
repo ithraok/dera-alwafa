@@ -1,0 +1,63 @@
+{
+  "assumptions": "150 visible users for stated hours, one new participation each; initial extra refreshes, manual pagination and other account traffic excluded; cache can reduce reads but not Worker invocations",
+  "measuredStatsRead": 1,
+  "measuredPublicStateRowsRead": 21,
+  "measuredNewParticipationRowsRead": 27,
+  "measuredNewParticipationRowsWritten": 7,
+  "measuredDuplicateRetryRowsRead": 25,
+  "measuredDuplicateRetryRowsWritten": 1,
+  "duplicateRetryNote": "No contribution or counter is added twice; SQLite AUTOINCREMENT bookkeeping still writes one internal sequence row",
+  "scenarios": [
+    {
+      "simultaneousVisibleUsers": 150,
+      "visibleHours": 2,
+      "pollRequests": 18000,
+      "participationRequests": 150,
+      "totalAPIRequests": 18150,
+      "rowsReadWithoutAnyCache": 382050,
+      "rowsWrittenNewParticipants": 1050,
+      "rowsWrittenIfEachRetriedOnce": 1200,
+      "withinWorkers100kRequestExample": true
+    },
+    {
+      "simultaneousVisibleUsers": 150,
+      "visibleHours": 6,
+      "pollRequests": 54000,
+      "participationRequests": 150,
+      "totalAPIRequests": 54150,
+      "rowsReadWithoutAnyCache": 1138050,
+      "rowsWrittenNewParticipants": 1050,
+      "rowsWrittenIfEachRetriedOnce": 1200,
+      "withinWorkers100kRequestExample": true
+    },
+    {
+      "simultaneousVisibleUsers": 150,
+      "visibleHours": 8,
+      "pollRequests": 72000,
+      "participationRequests": 150,
+      "totalAPIRequests": 72150,
+      "rowsReadWithoutAnyCache": 1516050,
+      "rowsWrittenNewParticipants": 1050,
+      "rowsWrittenIfEachRetriedOnce": 1200,
+      "withinWorkers100kRequestExample": true
+    },
+    {
+      "simultaneousVisibleUsers": 150,
+      "visibleHours": 24,
+      "pollRequests": 216000,
+      "participationRequests": 150,
+      "totalAPIRequests": 216150,
+      "rowsReadWithoutAnyCache": 4540050,
+      "rowsWrittenNewParticipants": 1050,
+      "rowsWrittenIfEachRetriedOnce": 1200,
+      "withinWorkers100kRequestExample": false
+    }
+  ],
+  "oneVisitorNoCacheReadReductionPercent": 99.64358452138494,
+  "cacheScope": "30-second per edge location and cursor; savings depend on traffic distribution",
+  "limitsSources": [
+    "https://developers.cloudflare.com/d1/platform/pricing/",
+    "https://developers.cloudflare.com/workers/platform/limits/"
+  ],
+  "paidPlanActivated": false
+}

@@ -1,0 +1,10 @@
+export const POLL_MS=60000;
+export const SNAPSHOT_KEY='dera:last-good:v1',PENDING_PREFIX='dera:pending:v1:';
+export const validStats=s=>s&&['total','prayers','thanks','loyalty','revision'].every(k=>Number.isSafeInteger(s[k])&&s[k]>=0)&&s.total===s.prayers+s.thanks+s.loyalty;
+export function delay(attempt,retryAfter=0,random=Math.random){return Math.max(retryAfter,Math.min(300000,5000*2**Math.min(attempt,6)))*(1+random()*.15);}
+export function loadSnapshot(storage){try{const s=JSON.parse(storage.getItem(SNAPSHOT_KEY));return validStats(s?.stats)&&Array.isArray(s.messages)?s:null}catch{return null}}
+export function saveSnapshot(storage,snapshot){try{storage.setItem(SNAPSHOT_KEY,JSON.stringify(snapshot));return true}catch{return false}}
+export function pending(storage){const list=[];try{for(let i=0;i<storage.length;i++){const key=storage.key(i);if(!key?.startsWith(PENDING_PREFIX))continue;try{const value=JSON.parse(storage.getItem(key));if(value&&typeof value.id==='string'&&key===PENDING_PREFIX+value.id&&typeof value.message==='string'&&value.message.length<=180)list.push(value)}catch{}}}catch{}return list.sort((a,b)=>a.queuedAt-b.queuedAt)}
+export function enqueue(storage,entry){if(pending(storage).length>=10)throw Error('لديك مشاركات محفوظة بانتظار الاتصال؛ انتظر إرسالها أولًا.');const item={...entry,id:crypto.randomUUID(),queuedAt:Date.now()};storage.setItem(PENDING_PREFIX+item.id,JSON.stringify(item));return item}
+export function acknowledge(storage,id){storage.removeItem(PENDING_PREFIX+id)}
+export async function requestAPI(path,opts={},fetcher=fetch){const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);try{const response=await fetcher('/api/'+path,{...opts,signal:controller.signal,cache:'no-store'});let data;try{data=await response.json()}catch{const e=Error('تعذر قراءة استجابة الخادم');e.retryable=true;throw e}if(!response.ok){const e=Error(data.error||'تعذر الاتصال');e.retryable=response.status===429||response.status>=500;e.retryAfter=Number(response.headers.get('Retry-After')||0)*1000;throw e}return data}catch(e){if(e.retryable===undefined)e.retryable=true;throw e}finally{clearTimeout(timer)}}
